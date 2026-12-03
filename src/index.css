@@ -1,0 +1,35 @@
+:root {
+  font-family: 'Avenir Next', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #0b1f3f;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #0b1f3f;
+  --muted: #66758d;
+  --paper: #f5f7fb;
+  --white: #ffffff;
+  --line: #dfe5ee;
+  --acid: #2f5bea;
+  --acid-dark: #2146c7;
+  --gold: #d4af37;
+  --serif: 'Bodoni 72', Didot, 'Songti SC', Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+a { color: inherit; }
+::selection { background: #dce5ff; color: var(--ink); }
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body { background: white; }
+  .sidebar, .mobile-header, .no-print, .standard-heading { display: none !important; }
+  .main-content, .page, .resume-workspace { margin: 0 !important; padding: 0 !important; display: block !important; }
+  .resume-paper { box-shadow: none !important; width: 100% !important; min-height: auto !important; padding: 0 !important; }
+  .resume-entry { break-inside: avoid; }
+}
